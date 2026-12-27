@@ -2,6 +2,8 @@
 
 > **Monitor, optimize, and control how your brand appears in AI search engines like ChatGPT, Claude, Gemini, and Perplexity.**
 
+**Live demo:** https://sentinelai-eight.vercel.app
+
 ![License](https://img.shields.io/badge/License-MIT-blue.svg)
 ![React](https://img.shields.io/badge/React-18-61DAFB?logo=react)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript)
@@ -802,7 +804,7 @@ REDDIT_USER_AGENT=sentinel-ai-bot/1.0
 
 ## License
 
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License.
 
 ---
 
